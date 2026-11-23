@@ -22,6 +22,17 @@ public class MovimentoBasico : MonoBehaviour
         inputMovimento = value.Get<Vector2>(); 
     }
 
+public void OnLowKick(InputValue value)
+    {
+        if (value.isPressed)
+        {
+            animator.SetTrigger("kicking");
+
+        }
+        
+    }
+
+
     public void Update()
     {
              
