@@ -191,6 +191,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 038063f70b2a8f248a8c37db1b44be93, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimentoBasico
+  velocidadeMovimento: 5
+  alturaPulo: 1
 --- !u!4 &14857743 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a42acf6c8cba9d2428e9e3739a16b0bf, type: 3}
@@ -255,7 +257,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 12e414769f303ec45991c3759418c4d1, type: 3}
   - {fileID: 8300000, guid: f20f33210e038684e86a1ad63948c170, type: 3}
   - {fileID: 8300000, guid: 48527cebc01fbd543a325f1757a66618, type: 3}
-  volume: 0.485
+  volume: 0.277
   pitchMinimo: 0.9
   pitchMaximo: 1.1
 --- !u!82 &14857753
