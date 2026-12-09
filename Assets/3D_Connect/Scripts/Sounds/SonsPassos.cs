@@ -6,6 +6,7 @@ public class SonsPassos : MonoBehaviour
 {
     [Header("Configurações de Áudio")]
     [SerializeField] private AudioClip[] clipesPassos;
+    
     [Range(0f, 1f)]
     [SerializeField] private float volume = 0.6f;
 
